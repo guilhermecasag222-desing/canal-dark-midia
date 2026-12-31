@@ -1,0 +1,18 @@
+arquivo | pagina | autor | licenca
+01-fremont.jpg | https://www.pexels.com/photo/2449452/ (arquivo: https://images.pexels.com/photos/2449452/pexels-photo-2449452.jpeg) | Craig Adderley | Pexels License
+02-linha.mp4 | https://www.pexels.com/video/pedestal-shot-of-a-car-manufacturing-facility-4468754/ | Engin Altundag | Pexels License
+03-model3.jpg | https://www.pexels.com/photo/12554289/ (arquivo: https://images.pexels.com/photos/12554289/pexels-photo-12554289.jpeg) | Makara Heng | Pexels License
+05-relogio.mp4 | https://www.pexels.com/video/close-up-video-of-clock-hands-854314/ | Pixabay (perfil no Pexels) | Pexels License
+06-drone-fabrica.mp4 | https://www.pexels.com/video/aerial-view-of-industrial-building-and-parking-lot-31260427/ | Altaf Shah | Pexels License
+07-robos.mp4 | https://www.pexels.com/video/automated-car-factory-6450803/ | Engin Altundag | Pexels License
+07-esteira.mp4 | https://www.pexels.com/video/industrial-conveyor-system-in-operation-32386524/ | Usman AbdulrasheedGambo | Pexels License
+08-musk-2019.jpg | https://www.dvidshub.net/image/5272542/spacex-ceo-visits-local-commands | U.S. Northern Command (Courtesy Photo), DoD EUA | Dominio publico (marcado "Public Domain" no DVIDS)
+09-bolsa.mp4 | https://www.pexels.com/video/video-of-a-stock-market-8480244/ | ArtHouse Studio | Pexels License
+10-quadro.mp4 | https://www.pexels.com/video/people-writing-on-a-whiteboard-6062485/ | Bonus Studio | Pexels License
+10-chao-fabrica.mp4 | https://pixabay.com/videos/factory-industrial-worker-engineer-88231/ | Digital_Expert | Pixabay Content License
+
+Observacoes:
+- Videos em 1920x1080 (Full HD). 07-esteira.mp4 e 100 fps; 06-drone-fabrica.mp4 e 60 fps.
+- 08-musk-2019.jpg: o botao de download original do DVIDS deu 403 (exige login); salvo a versao publica de 2000x1429 servida pelo proprio DVIDS.
+- Licencas: https://www.pexels.com/license/ | https://pixabay.com/service/license-summary/ | https://www.dvidshub.net/about/copyright
+- Foto 08 mostra pessoas reais: dominio publico cobre a foto, nao o direito de imagem/endosso.
