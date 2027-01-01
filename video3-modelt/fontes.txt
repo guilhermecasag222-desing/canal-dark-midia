@@ -1,0 +1,27 @@
+arquivo | pagina | autor | licenca
+01-linha-1913.jpg | https://commons.wikimedia.org/wiki/File:Assembly_line_at_the_Ford_Motor_Company%27s_Highland_Park_plant_LCCN2011661021.jpg | Library of Congress (Miscellaneous Items in High Demand) | Dominio publico
+02-modelt-1908.jpg | https://commons.wikimedia.org/wiki/File:Car_on_Lake_Washington_Boulevard,_1908_-_DPLA_-_7dda32784cd22e927082d37bb5bb8f81_(page_1).jpg | O.T. Frasch | Dominio publico
+03-anuncio-850.png | https://commons.wikimedia.org/wiki/File:1909_FORD-T%3Dpublicit%C3%A9_avec_l%27acier_au_vanadium.png | Ford Motor Company | Dominio publico
+04-magneto.jpg | https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913_(restored).jpg | Autor desconhecido (Ford, 1913) | Dominio publico
+05-bodydrop.jpg | https://commons.wikimedia.org/wiki/File:AssemblyLine.jpg | Autor desconhecido (Ford, 1913) | Dominio publico
+06-multidao.jpg | https://commons.wikimedia.org/wiki/File:Change_of_work_shift_at_Ford_Motor_Company.jpg | Detroit Publishing Company | Dominio publico
+07-henryford.jpg | https://commons.wikimedia.org/wiki/File:Henry_Ford_1919.jpg | Hartsook / National Photo Company | Dominio publico
+08-relogio.mp4 | https://www.pexels.com/video/close-up-of-an-analog-clock-9160922/ | emirkhan bal | Pexels License
+09-carro-antigo.mp4 | https://www.pexels.com/video/classic-convertible-driving-through-scenic-road-32899719/ | Efrem Efre | Pexels License
+09-carro-antigo-rua.mp4 | https://www.pexels.com/video/classic-cars-in-historic-european-street-39189614/ | mark soetebier | Pexels License
+10-esteira.mp4 | https://www.pexels.com/video/automated-factory-conveyor-in-action-32386536/ | Usman AbdulrasheedGambo | Pexels License
+11-moedas.mp4 | https://www.pexels.com/video/close-up-footage-of-a-coins-and-hundred-bill-5651777/ | Tima Miroshnichenko | Pexels License
+11-notas.mp4 | https://www.pexels.com/video/close-up-shot-of-currency-notes-4145893/ | Matthias Groeneveld | Pexels License
+
+Observacoes:
+- Todas as fotos do Wikimedia estao marcadas "Public domain" na pagina do arquivo.
+- 01-linha-1913.jpg: linha de chassis em Highland Park, 1913. So 1536x1236 (e o maior que existe desta foto no Wikimedia).
+- 02-modelt-1908.jpg: Model T numa estrada de Seattle, 1908; o carro aparece pequeno no quadro (da para dar zoom, 3419x2205).
+- 03-anuncio-850.png: anuncio de 1909 "Ford Four Cylinder... Touring Car $850" (vertical, 3379x5125).
+- 04-magneto.jpg: linha de montagem do magneto do volante, Highland Park, 1913 (versao restaurada).
+- 05-bodydrop.jpg: carroceria descendo por rampa sobre o chassi, Highland Park, 1913. So 1824x1456 (maior versao disponivel).
+- 06-multidao.jpg: multidao de operarios no portao/rua da fabrica Ford (Detroit Publishing, anos 1910). NAO e a foto da fila do "five dollar day" de janeiro de 1914; essa nao achei no Wikimedia com licenca marcada.
+- 07-henryford.jpg: retrato de Henry Ford, Hartsook, 1919 (vertical).
+- Videos em 1920x1080, entre 9 e 30 s. 10-esteira.mp4 e 100 fps.
+- 08-relogio.mp4 e relogio analogico (nao cronometro).
+- Licencas: https://www.pexels.com/license/ | https://commons.wikimedia.org/wiki/Commons:Licensing

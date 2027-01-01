@@ -1,0 +1,27 @@
+arquivo | pagina | autor | licenca
+01-galpao.mp4 | https://www.pexels.com/video/a-footage-of-an-abandoned-building-8219164/ | Ojyrai Films | Pexels License
+01-fabrica-vazia.mp4 | https://www.pexels.com/video/video-of-a-abandoned-factory-10095265/ | Teo Doulke | Pexels License
+02-linha.mp4 | https://www.pexels.com/video/assembly-line-at-automobile-factory-in-bangladesh-32305292/ | Emrul Kausar Emon | Pexels License
+03-porta.mp4 | https://www.pexels.com/video/car-door-repair-in-a-professional-workshop-32329388/ | Vitaliy Izonin | Pexels License
+04-aperto-mao.mp4 | https://www.pexels.com/video/closeup-video-of-a-handshake-8426053/ | Kampus Production | Pexels License
+05-shinkansen.mp4 | https://www.pexels.com/video/high-speed-bullet-train-in-tokyo-station-41119817/ | Nakamuhcho | Pexels License
+05-metro-toquio.mp4 | https://www.pexels.com/video/tokyo-subway-train-arrival-at-platform-30364860/ | Bobby Brown | Pexels License
+06-equipe.mp4 | https://www.pexels.com/video/efficient-blue-collar-team-in-textile-production-31529056/ | EqualStock IN | Pexels License
+07-botao-emergencia.mp4 | https://www.pexels.com/video/a-person-pressing-a-button-4957783/ | Tima Miroshnichenko | Pexels License
+08-luz-alerta.mp4 | https://www.pexels.com/video/industrial-warning-light-in-factory-setting-31751316/ | Dominik Zitka | Pexels License
+09-cronometro.mp4 | https://www.pexels.com/video/close-up-view-of-pocket-watch-4952881/ | David Roberts | Pexels License
+09-prancheta.mp4 | https://www.pexels.com/video/close-up-footage-of-a-person-filling-up-the-form-8060739/ | Pavel Danilyuk | Pexels License
+10-corolla.jpg | https://www.pexels.com/photo/sixth-generation-toyota-corolla-gt-taking-a-turn-19151965/ (arquivo: https://images.pexels.com/photos/19151965/pexels-photo-19151965.jpeg) | Audy of Course | Pexels License
+11-patio-carros.mp4 | https://www.pexels.com/video/aerial-view-of-large-parking-lot-full-of-cars-35848643/ | Altaf Shah | Pexels License
+12-nummi.jpg | https://commons.wikimedia.org/wiki/File:NUMMIplantMissionPeakPanorama_3199.jpg | Ellen Levy Finch (Elf) | CC BY-SA 3.0
+12-fremont.jpg | https://commons.wikimedia.org/wiki/File:Tesla_Factory,_Fremont_(CA,_USA)_(8763129679).jpg | Maurizio Pesce | CC BY 2.0
+
+Observacoes:
+- Videos em 1920x1080, entre 7 e 25 s. 06-equipe.mp4 e 50 fps; 11-patio-carros.mp4 e 60 fps.
+- 10-corolla.jpg: Corolla vermelho de 6a geracao (anos 80, mesma epoca da NUMMI), carro de rali com adesivos pequenos. 5472x3648.
+- 12-nummi.jpg: panorama da fabrica NUMMI (2010) de longe, 2912x800 (formato panoramico, precisa recortar/zoom).
+- 12-fremont.jpg: interior da fabrica Tesla em Fremont (2011). Original bloqueado pelo Wikimedia (limite de acesso); salva a versao de 1920x1277 servida pelo proprio Wikimedia.
+- CC BY / CC BY-SA exigem credito: "Foto: Ellen Levy Finch, CC BY-SA 3.0" e "Foto: Maurizio Pesce, CC BY 2.0" na descricao do video.
+- 03-porta.mp4 e porta de carro em oficina (nao em linha de montagem); nao achei clipe bom de porta sendo montada em fabrica.
+- 06-equipe.mp4 e equipe em bancada de fabrica textil (nao automotiva).
+- Licencas: https://www.pexels.com/license/ | https://creativecommons.org/licenses/by-sa/3.0/ | https://creativecommons.org/licenses/by/2.0/
