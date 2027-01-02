@@ -1,0 +1,11 @@
+arquivo | pagina | autor | licenca
+01-predio.mp4 | https://www.pexels.com/video/4876782/ | Nathan Cain | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+02-apagao.mp4 | https://www.pexels.com/video/35342049/ | Rahime Gül | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+03-ram.mp4 | https://www.pexels.com/video/11537350/ | Joshua Malic | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+04-pc-antigo.mp4 | https://www.pexels.com/video/20503026/ | Stefan | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-preco.mp4 | https://www.pexels.com/video/5889466/ | Max Fischer | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-montando.mp4 | https://www.pexels.com/video/854969/ | Pixabay | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-placa-mae.mp4 | https://www.pexels.com/video/6754818/ | Tima Miroshnichenko | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- Nada da marca Dell: PC e pecas genericas.

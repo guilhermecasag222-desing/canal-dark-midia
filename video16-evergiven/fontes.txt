@@ -1,0 +1,12 @@
+arquivo | pagina | autor | licenca
+01-evergiven.jpg | https://commons.wikimedia.org/wiki/File:Ever_Given_container_ship.jpg | Robert Schwemmer (NOAA) | CC BY-SA 2.0
+01-suez-satelite.jpg | https://commons.wikimedia.org/wiki/File:Container_Ship_%27Ever_Given%27_stuck_in_the_Suez_Canal%2C_Egypt_-_March_24th%2C_2021_cropped.jpg | Copernicus Sentinel (ESA), processado por Pierre Markuse | CC BY 2.0
+02-portaconteiner.mp4 | https://www.pexels.com/video/38288270/ | Wolfgang Weiser | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+03-rebocador.mp4 | https://www.pexels.com/video/11330938/ | Михаил Косолапович | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+04-escavadeira.mp4 | https://www.pexels.com/video/35649970/ | Val А | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-navios.mp4 | https://www.pexels.com/video/34901082/ | Somogro Bangladesh | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-porto.mp4 | https://www.pexels.com/video/6595369/ | Kelly | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- 01-suez-satelite: imagem de satelite Copernicus Sentinel-2 (real), processada por Pierre Markuse.
+- Arquivos CC BY / CC BY-SA: dar credito ao autor na descricao do video (CC BY-SA: mesma licenca se o arquivo for alterado).

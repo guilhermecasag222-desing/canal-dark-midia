@@ -1,0 +1,13 @@
+arquivo | pagina | autor | licenca
+01-incendio.mp4 | https://www.pexels.com/video/31129968/ | Kelly | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+02-predio-queimado.mp4 | https://www.pexels.com/video/6694074/ | Matthias Groeneveld | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+03-linha.mp4 | https://www.pexels.com/video/41511132/ | Dmitry Romanoff | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+03-linha-robos.mp4 | https://www.pexels.com/video/6450803/ | Engin Altundağ | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+04-freio.mp4 | https://www.pexels.com/video/6870344/ | Gustavo Fring | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-cnc.mp4 | https://www.pexels.com/video/31751327/ | Dominik Zítka | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-costura.mp4 | https://www.pexels.com/video/32205570/ | Marcio Ribeiro | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-esteira.mp4 | https://www.pexels.com/video/4473187/ | Erkan Avanoğlu | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- Nao achei galpao pegando fogo com licenca livre: 01-incendio e fumaca vista do alto sobre area industrial.
+- 03-linha sao robos em fabrica de carro generica, sem marca Toyota.

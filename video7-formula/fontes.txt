@@ -1,0 +1,13 @@
+arquivo | pagina | autor | licenca
+01-prateleira.mp4 | https://www.pexels.com/video/3929080/ | CityXcape | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+02-formula.jpg | https://commons.wikimedia.org/wiki/File:Baby_Formula_Powder_%2850841930296%29.jpg | ajay_suresh | CC BY 2.0
+03-c17.jpg | https://commons.wikimedia.org/wiki/File:521st_AMOW%2C_Total_Force_aircrew_execute_first_Operation_Fly_Formula_delivery_%287227866%29.jpg | U.S. Air Force, 1st Lt. Emma Quirk | Public domain
+04-envase.mp4 | https://www.pexels.com/video/38806016/ | Kiwi and Camera | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-laboratorio.mp4 | https://www.pexels.com/video/9373589/ | Mikhail Nilov | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-chuva.mp4 | https://www.pexels.com/video/6167245/ | Al d'Vilas | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-mercado.mp4 | https://www.pexels.com/video/853782/ | Coverr | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- Sem rosto de bebe: 02-formula e so o po com a colher medidora.
+- 03-c17 e a primeira entrega da Operation Fly Formula (Forca Aerea dos EUA, dominio publico).
+- Arquivos CC BY / CC BY-SA: dar credito ao autor na descricao do video (CC BY-SA: mesma licenca se o arquivo for alterado).

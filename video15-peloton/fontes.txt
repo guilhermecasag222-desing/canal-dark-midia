@@ -1,0 +1,11 @@
+arquivo | pagina | autor | licenca
+01-obra.mp4 | https://www.pexels.com/video/5674342/ | Site Engine | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+02-ergometrica.mp4 | https://www.pexels.com/video/4367757/ | Pavel Danilyuk | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+03-academia-vazia.mp4 | https://www.pexels.com/video/37317186/ | Dishant Babariya | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+04-academia-cheia.mp4 | https://www.pexels.com/video/12188774/ | utopia 36 | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-corda.mp4 | https://www.pexels.com/video/6388397/ | Tima Miroshnichenko | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-armazem.mp4 | https://www.pexels.com/video/6169987/ | Tima Miroshnichenko | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-grafico.mp4 | https://www.pexels.com/video/36435763/ | Jakub Zerdzicki | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- Nada da marca Peloton: bike ergometrica generica.

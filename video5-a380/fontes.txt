@@ -1,0 +1,14 @@
+arquivo | pagina | autor | licenca
+01-a380.jpg | https://commons.wikimedia.org/wiki/File:Qantas_a380_vh-oqa_takeoff_heathrow_arp.jpg | Adrian Pingstone | Public domain
+02-linha-toulouse.jpg | https://commons.wikimedia.org/wiki/File:%22Jean-Luc_Lagard%C3%A8re%22_A380_Final_assembly_line.JPG | Duch.seb | CC BY-SA 3.0
+02-montagem.jpg | https://commons.wikimedia.org/wiki/File:A380_Emirates_being_assembled_in_the_Largard%C3%A8re_FAL..JPG | Duch.seb | CC BY-SA 3.0
+03-chicote.mp4 | https://www.pexels.com/video/6079428/ | Kelly | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+04-tecnico.mp4 | https://www.pexels.com/video/6079417/ | Kelly | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-cad.mp4 | https://www.pexels.com/video/31575760/ | Allan González | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-hangar.mp4 | https://www.pexels.com/video/2658999/ | 杉原 桂 | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-decolagem.mp4 | https://www.pexels.com/video/11130977/ | Alireza Akhlaghi | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- 02-linha-toulouse e o predio da linha final Jean-Luc Lagardere por fora; 02-montagem e um A380 sendo montado la dentro.
+- Fotos Wikimedia em 1920 px (versao reduzida do original).
+- Arquivos CC BY / CC BY-SA: dar credito ao autor na descricao do video (CC BY-SA: mesma licenca se o arquivo for alterado).

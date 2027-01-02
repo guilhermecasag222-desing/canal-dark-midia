@@ -1,0 +1,14 @@
+arquivo | pagina | autor | licenca
+01-estrada.mp4 | https://www.pexels.com/video/35244343/ | Christopher Borges | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+02-reagan-york.jpg | https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_waving_during_a_trip_to_York%2C_Pennsylvania_to_visit_the_Harley_Davidson_motorcycle_plant_-_DPLA_-_e76fb266eb92956dfac4c917ee6a8748.jpg | White House Photographic Office | Public domain
+03-fabrica-antiga.jpg | https://commons.wikimedia.org/wiki/File:Motor_Vehicles_-_Manufacture_of_-_Manufacturing_motorcycles_and_sidecars._Gear_shapers_and_gear_hobbers_working_on_transmission_parts._In_the_plant_of_Harley_Davidson_Motor_Co.%2C_Mil_-_DPLA_-_ba80954c4f5d9a3b9a5a5294371128d5.jpg | War Department (EUA) | Public domain
+04-motos.mp4 | https://www.pexels.com/video/8551059/ | Kindel Media | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-estoque.mp4 | https://www.pexels.com/video/37208839/ | Mahadi Hassan Molla | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-paquimetro.mp4 | https://www.pexels.com/video/5846664/ | Tima Miroshnichenko | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-rio.mp4 | https://www.pexels.com/video/11004315/ | Владимир Брызгин | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- Nao achei foto da fabrica de York sozinha com licenca livre; 02-reagan-york e Reagan na fabrica de York (1987, dominio publico).
+- 03-fabrica-antiga e a fabrica da Harley em Milwaukee (War Department, dominio publico), nao York.
+- 04-motos sao motos genericas estacionadas, nao da pra garantir que sao japonesas.
+- 01-estrada foi recomprimido pra caber em 40 MB.

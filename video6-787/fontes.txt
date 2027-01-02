@@ -1,0 +1,12 @@
+arquivo | pagina | autor | licenca
+01-787.jpg | https://commons.wikimedia.org/wiki/File:Boeing_787_first_flight.jpg | Dave Sizer (derivado: Altair78) | CC BY 2.0
+02-dreamlifter.jpg | https://commons.wikimedia.org/wiki/File:Boeing_747-400LCF_Dreamlifter_%28N747BC%29.jpg | Quintin Soloviev | CC BY 4.0
+03-parafusos.mp4 | https://www.pexels.com/video/3024343/ | Dan Cristian Pădureț | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+04-globo.mp4 | https://www.pexels.com/video/29838682/ | emirkhan bal | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-turbina.mp4 | https://www.pexels.com/video/28586467/ | AP Vibes | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-hangar.mp4 | https://www.pexels.com/video/11866363/ | Низам DRedd | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-nuvens.mp4 | https://www.pexels.com/video/3042105/ | Subhadip Ghosh | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- Fotos Wikimedia em 1920 px (versao reduzida do original).
+- Arquivos CC BY / CC BY-SA: dar credito ao autor na descricao do video (CC BY-SA: mesma licenca se o arquivo for alterado).

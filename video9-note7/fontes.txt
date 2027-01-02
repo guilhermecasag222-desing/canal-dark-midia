@@ -1,0 +1,11 @@
+arquivo | pagina | autor | licenca
+01-aeroporto.mp4 | https://www.pexels.com/video/37130584/ | Kelly | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+02-carregando.mp4 | https://www.pexels.com/video/35999376/ | Jakub Bukowski | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+03-fumaca.mp4 | https://www.pexels.com/video/4320605/ | Miguel Á. Padriñán | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+04-bateria.mp4 | https://www.pexels.com/video/6754816/ | Tima Miroshnichenko | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-laboratorio.mp4 | https://www.pexels.com/video/6754829/ | Tima Miroshnichenko | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-solda.mp4 | https://www.pexels.com/video/5736195/ | Wojciech | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-smt.mp4 | https://www.pexels.com/video/32386534/ | Usman AbdulrasheedGambo | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- Bateria: interior de celular generico, sem marca em destaque.

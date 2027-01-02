@@ -1,0 +1,11 @@
+arquivo | pagina | autor | licenca
+01-loja.mp4 | https://www.pexels.com/video/8195083/ | Kampus Production | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+02-designer.mp4 | https://www.pexels.com/video/34600584/ | Caleb Oquendo | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+03-costura.mp4 | https://www.pexels.com/video/36066883/ | Airam Dato-on | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+04-navio.mp4 | https://www.pexels.com/video/40462420/ | Magda Ehlers | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-centro.mp4 | https://www.pexels.com/video/4477603/ | Paul Cruz | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-liquidacao.mp4 | https://www.pexels.com/video/5889450/ | Max Fischer | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-manequins.mp4 | https://www.pexels.com/video/4517768/ | Anvar Tushakov | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- Nada da marca Zara: loja e liquidacao genericas.

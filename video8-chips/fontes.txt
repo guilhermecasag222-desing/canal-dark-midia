@@ -1,0 +1,12 @@
+arquivo | pagina | autor | licenca
+01-patio.mp4 | https://www.pexels.com/video/27365322/ | David Pickup | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+02-chip.mp4 | https://www.pexels.com/video/6755158/ | Tima Miroshnichenko | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+03-wafer.jpg | https://commons.wikimedia.org/wiki/File:Silicon_Wafer_20190210.jpg | Enrique Jiménez | CC BY-SA 2.0
+04-sala-limpa.mp4 | https://www.pexels.com/video/31522468/ | Bhavesh Mariyappa | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-home-office.mp4 | https://www.pexels.com/video/9130352/ | Dario Fernandez Ruz | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-neve.mp4 | https://www.pexels.com/video/30181650/ | Brixiv | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-painel.mp4 | https://www.pexels.com/video/13850345/ | Erik Mclean | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- 01-patio e 06-neve foram recomprimidos pra caber em 40 MB (mesmo video, 01-patio cortado em 30 s).
+- Arquivos CC BY / CC BY-SA: dar credito ao autor na descricao do video (CC BY-SA: mesma licenca se o arquivo for alterado).

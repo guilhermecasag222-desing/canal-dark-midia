@@ -1,0 +1,11 @@
+arquivo | pagina | autor | licenca
+01-fila.mp4 | https://www.pexels.com/video/6229548/ | Bonus Studio | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+02-familia.mp4 | https://www.pexels.com/video/4555386/ | Ketut Subiyanto | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+03-prateleira.mp4 | https://www.pexels.com/video/3929080/ | CityXcape | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+04-armazem.mp4 | https://www.pexels.com/video/36306203/ | Ferdie Cayanga | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-interruptor.mp4 | https://www.pexels.com/video/5498990/ | Bonus Studio | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-controle.mp4 | https://www.pexels.com/video/4523109/ | Polina Tankilevitch | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-loja.mp4 | https://www.pexels.com/video/4750042/ | Anvar Tushakov | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- Sem console da Nintendo: controles genericos.

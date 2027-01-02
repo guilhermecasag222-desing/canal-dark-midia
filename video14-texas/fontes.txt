@@ -1,0 +1,13 @@
+arquivo | pagina | autor | licenca
+01-apagao.mp4 | https://www.pexels.com/video/41594476/ | Can Ergir | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+02-fio-gelo.jpg | https://commons.wikimedia.org/wiki/File:Ice_storm_Tinton_Falls.jpg | Tom Shortell | CC BY 2.5
+02-gelo.mp4 | https://www.pexels.com/video/36236734/ | SHOX ART | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+03-cano.jpg | https://commons.wikimedia.org/wiki/File:Frozen_flood_control_pipe.jpg | Sam Altenberger | CC BY 4.0
+04-refinaria.mp4 | https://www.pexels.com/video/37151630/ | Julián Armando Santos | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+05-pellets.mp4 | https://www.pexels.com/video/32245122/ | Usman AbdulrasheedGambo | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+06-parachoque.mp4 | https://www.pexels.com/video/33129095/ | svetlana photographer | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+07-domino.mp4 | https://www.pexels.com/video/41893900/ | Brecht Corbeel | Pexels License (uso comercial livre, sem atribuicao obrigatoria)
+
+Observacoes:
+- 01-apagao sao velas no escuro.
+- Arquivos CC BY / CC BY-SA: dar credito ao autor na descricao do video (CC BY-SA: mesma licenca se o arquivo for alterado).
